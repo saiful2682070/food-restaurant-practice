@@ -148,3 +148,148 @@
     letter-spacing: 0%;
     text-align: center;
 }
+
+#single_card{
+    width: 1920px;
+    height: 651px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+
+}
+#single_card .img_pizza{
+    width: 424px;
+    margin-bottom: 32px;
+}
+
+#single_card .img_pizza img{
+    width: 100%;
+    text-align: center;
+} 
+.sub_button{
+    padding: 14px 32px 14px 32px;
+    border-radius: 8px;
+    background: rgba(82, 195, 3, 0.15);
+    margin-bottom: 24px;
+}
+.sub_button .sub_button_text{
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#single_card .single_card_heading{
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 47px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+#single_card .single_card_des{
+    opacity: 0.7;
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+#about{
+    width: 1920;
+    height: 671px;
+    margin: 184px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#about .about_img{
+    width: 960px;
+    height: 671px;
+}
+#about .about_img img{
+    width: 100%;
+    height: 100%;
+}
+#about .about_content{
+    width: 830px;
+    height: 398px;
+    margin: 0 auto;
+}
+.about_heading{
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.about_des{
+    opacity: 0.6;
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 78px;
+}
+.about_follow{
+    opacity: 0.7;
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.follow_div{
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 2px solid rgba(16, 16, 16, 0.2);
+    border-top: 2px solid rgba(16, 16, 16, 0.2);
+    margin-bottom: 62px;
+}
+.about_icons{
+    margin: 0 auto;
+    text-align: center;
+}
+.about_icons img{
+    width: 40px;
+    height: 40px;
+    margin: 0 32px;
+    cursor: pointer;
+}
+
+#footer{
+    background-image: url('../assets/social-bg.png');
+    width: 1920px;
+    height: 671px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer_content{
+    width: 1320px;
+    height: 326px;
+    text-align: center;
+}
